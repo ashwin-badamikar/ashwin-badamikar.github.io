@@ -694,3 +694,9 @@ img{ max-width:100%; display:block; }
   hyphens:auto;
   -webkit-hyphens:auto;
 }
+
+/* ===================== NO SIDEWAYS MOVEMENT ===================== */
+html, body{
+  overscroll-behavior-x:none;
+  overflow-x:clip;
+}
