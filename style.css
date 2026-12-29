@@ -693,4 +693,8 @@ img{ max-width:100%; display:block; }
 .project-points li{
   text-align:justify !important;
   text-justify:inter-word;
+  hyphens:auto;
+  -webkit-hyphens:auto;
+  text-wrap:pretty;
+  word-spacing:-0.02em;
 }
