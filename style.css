@@ -684,3 +684,13 @@ img{ max-width:100%; display:block; }
   .section__inner, .nav__inner, .hero__inner{ padding:0 20px; }
   .footer__inner{ padding:0 20px; }
 }
+
+/* ===================== JUSTIFIED TEXT ===================== */
+.hero__desc,
+.about__text p,
+.timeline__bullets li,
+.project-card > p,
+.project-points li{
+  text-align:justify;
+  text-justify:inter-word;
+}
